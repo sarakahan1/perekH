@@ -8,7 +8,6 @@ function Register() {
     password: "",
     passwordCheck: "",
   });
-  //   let bool = true;
   function handleSubmit() {
     fetch("http://localhost:3000/users", {
       method: "POST",
@@ -27,7 +26,6 @@ function Register() {
   }
   function checkPassword() {
     if (form.password === form.passwordCheck) {
-      //   bool = false;
       handleSubmit();
     } else {
       alert("no");
@@ -69,7 +67,7 @@ function Register() {
           value={form.passwordCheck}
           onChange={handleChange}
         ></input>
-        <button type="submit" /*disabled={bool}*/>Submit</button>
+        <button type="submit">Submit</button>
       </form>
     </>
   );
